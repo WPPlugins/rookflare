@@ -1,0 +1,125 @@
+/* Rookflare settings screen. Scoped to .rookflare so nothing leaks into other admin screens. */
+.rookflare .rookflare-lead {
+	max-width: 720px;
+	font-size: 14px;
+}
+
+.rookflare .rookflare-layout {
+	display: grid;
+	gap: 24px;
+	align-items: start;
+	margin-top: 16px;
+}
+
+@media (min-width: 1100px) {
+	.rookflare .rookflare-layout {
+		grid-template-columns: minmax(0, 1fr) 360px;
+	}
+}
+
+.rookflare .rookflare-check {
+	display: block;
+	margin-bottom: 8px;
+}
+
+.rookflare .rookflare-card {
+	overflow-wrap: anywhere;
+	padding: 20px;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(11, 13, 16, 0.06);
+}
+
+.rookflare .rookflare-card__head {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.rookflare .rookflare-card__title {
+	margin: 0;
+	font-size: 15px;
+}
+
+.rookflare .rookflare-logo {
+	display: block;
+	flex-shrink: 0;
+	width: 28px;
+	height: 28px;
+}
+
+.rookflare .rookflare-status {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin: 0 0 4px;
+	font-weight: 600;
+}
+
+.rookflare .rookflare-muted {
+	margin: 0 0 8px;
+	color: #50575e;
+}
+
+.rookflare .rookflare-dot {
+	display: inline-block;
+	flex: none;
+	width: 8px;
+	height: 8px;
+	margin-inline-end: 4px;
+	border-radius: 50%;
+	background: #8c8f94;
+}
+
+.rookflare .rookflare-dot--ok {
+	background: #079455;
+}
+
+.rookflare .rookflare-dot--warning {
+	background: #dc6803;
+}
+
+.rookflare .rookflare-dot--critical {
+	background: #d92d20;
+}
+
+.rookflare .rookflare-facts {
+	display: grid;
+	grid-template-columns: max-content minmax(0, 1fr);
+	gap: 8px 16px;
+	margin: 16px 0;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.rookflare .rookflare-facts dt {
+	color: #50575e;
+}
+
+.rookflare .rookflare-facts dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.rookflare .rookflare-link {
+	color: #2635d6;
+	font-weight: 600;
+}
+
+.rookflare .rookflare-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 16px 0 8px;
+}
+
+.rookflare .rookflare-actions form {
+	margin: 0;
+}
+
+.rookflare .rookflare-disconnect {
+	color: #b32d2e;
+}
